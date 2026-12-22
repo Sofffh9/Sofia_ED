@@ -10,6 +10,7 @@ si las funciones son correctas con pruebas unitarias, HUnit
 ## Detalles
 
 **tiempo:** 2 horas y 8 minutos 
+
 **prueba de haskell** Cases: 22  Tried: 22  Errors: 0  Failures: 0
 
 ---
