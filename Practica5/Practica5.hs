@@ -1,4 +1,5 @@
-import Data.Char (toUpper)
+module Practica5 where
+import Auxiliar
 
 {-
 Funcion: hollerBack 
@@ -6,20 +7,17 @@ Definicion: Toma una cadena de minusculas y las devuelve Mayusculas
 -}
 
 hollerBack :: String -> String 
-hollerBack  = map toUpper 
+hollerBack  = map auxMayus 
 
 
 {- 
-Funcion: decimalBinario 
+Funcion: decimal_binario  (como esta en test)
 Definicion: Toma un entero decimal y regresa una lista de enteros en notacion binaria 
 -}
 
-decimalBinario :: Int -> [Int]
-decimalBinario 0 = [0]
-decimalBinario n = reverse (aux n)
-  where
-    aux 0 = []
-    aux m = (m `mod` 2) : aux (m `div` 2)
+decimal_binario :: Int -> [Int]
+decimal_binario 0 = [0]
+decimal_binario n = reverse (auxBin n)
 
 {- 
 Funcion:  replica 
