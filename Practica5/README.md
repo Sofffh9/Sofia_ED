@@ -2,12 +2,12 @@
 
 # README de la practica 5 
 
-##Objetivo
+## Objetivo
 
 Practicar la recursion en haskell, sobre listas, enteros y funciones auxiliares, tambien comprobar
 si las funciones son correctas con pruebas unitarias, HUnit 
 
-##Detalles
+## Detalles
 
 **tiempo:** 2 horas y 8 minutos 
 **prueba de haskell** Cases: 22  Tried: 22  Errors: 0  Failures: 0
@@ -29,5 +29,5 @@ llamadas de espera, ahorrando memoria
 en cada
 
 ---
-##Comentarios Extra
+## Comentarios Extra
 vi lo de los 3 commits pero acabe la practica y despues me acorde :pensive:
